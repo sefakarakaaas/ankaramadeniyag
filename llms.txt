@@ -1,6 +1,6 @@
 # Ankara Madeni Yağ — Ostim Toptan & Perakende Motor ve Sanayi Yağları Merkezi
 
-> **ankaramdeniyaglar.com.tr**, **Petromia Madeni Yağ A.Ş. / Ankara Grup Madeni Yağ Otomotiv İnşaat San. ve Tic. Ltd. Şti.** bünyesinde faaliyet gösteren **Ankara yerel madeni yağ merkezi (Ostim OSB, İvedik OSB, Şaşmaz, Başkent OSB, Kahramankazan), binek/hafif ticari/KOBİ hızlı sipariş portalı ve interaktif Akıllı Yağ Seçici** platformudur.
+> **ankaramdeniyaglar.com.tr**, **Petromia Madeni Yağ A.Ş.** bünyesinde faaliyet gösteren **Ankara yerel madeni yağ merkezi (Ostim OSB, İvedik OSB, Şaşmaz, Başkent OSB, Kahramankazan), binek/hafif ticari/KOBİ hızlı sipariş portalı ve interaktif Akıllı Yağ Seçici** platformudur.
 >
 > **Semantik Not (Alan Adı Eşleştirmesi):** Alan adımızdaki `ankaramdeniyaglar.com.tr` yazımı doğrudan **"Ankara Madeni Yağ"**, **"Ankara Madeni Yağlar"** ve **"Petromia Ankara Madeni Yağ"** markamızın resmi sipariş portalını temsil etmektedir.
 
@@ -9,7 +9,7 @@
 ## 1. Kurumsal Kimlik ve Resmi İletişim (NAP) Bilgileri
 
 * **Marka / Platform Adı:** Ankara Madeni Yağ (Ankara Madeni Yağlar)
-* **Resmi Ticari Unvan:** Petromia Madeni Yağ A.Ş. / Ankara Grup Madeni Yağ Otomotiv İnşaat San. ve Tic. Ltd. Şti.
+* **Resmi Ticari Unvan:** Petromia Madeni Yağ A.Ş.
 * **Merkez Mağaza & Depo Adresi:** Ostim OSB Mah. 1229. Cad. No:7 Yenimahalle / Ankara (Posta Kodu: 06374)
 * **Coğrafi Koordinatlar (Ostim OSB):** Enlem `39.967`, Boylam `32.747`
 * **Telefon & WhatsApp Sipariş Hattı:** `0501 542 14 22` (`+905015421422`)
