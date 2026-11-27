@@ -211,6 +211,8 @@
         .filter-select:focus { border-color: var(--accent); box-shadow: 0 0 0 4px rgba(44, 83, 100, 0.1); }
         .filter-select:disabled { background: #f1f5f9; cursor: not-allowed; color: #94a3b8; }
 
+        .selector-workspace { width: 100%; display: flex; flex-wrap: wrap; gap: 32px; align-items: flex-start; }
+
         .products-area { flex: 2.5; min-width: 300px; }
         .product-list { display: flex; flex-direction: column; gap: 24px; }
         
@@ -232,8 +234,15 @@
         .btn-add { background: var(--action); color: #fff; border: none; padding: 12px 20px; border-radius: 8px; font-weight: 600; cursor: pointer; transition: all 0.3s; font-size: 14px; display: flex; align-items: center; gap: 8px; box-shadow: 0 4px 6px rgba(245, 158, 11, 0.2); width: 100%; justify-content: center; }
         .btn-add:hover { background: #d97706; transform: translateY(-2px); box-shadow: 0 6px 12px rgba(245, 158, 11, 0.3); }
 
-        .cart-area { flex: 1; min-width: 320px; background: #fff; border: 1px solid var(--border); border-radius: var(--radius); padding: 32px; position: sticky; top: 90px; box-shadow: var(--shadow-md); }
-        .cart-title { font-size: 20px; color: var(--primary); border-bottom: 2px solid var(--border); padding-bottom: 16px; margin-bottom: 24px; font-weight: 700; display: flex; align-items: center; gap: 8px; }
+        .cart-area { flex: 1; min-width: 320px; background: #fff; border: 1px solid var(--border); border-radius: var(--radius); padding: 28px; position: sticky; top: 90px; box-shadow: var(--shadow-md); transition: padding 0.2s ease; }
+        .cart-header { display: flex; justify-content: space-between; align-items: center; gap: 12px; border-bottom: 2px solid var(--border); padding-bottom: 16px; margin-bottom: 24px; }
+        .cart-title { font-size: 20px; color: var(--primary); font-weight: 700; display: flex; align-items: center; gap: 8px; }
+        .cart-badge { display: inline-flex; align-items: center; justify-content: center; min-width: 26px; height: 26px; padding: 0 8px; border-radius: 999px; background: var(--action); color: #fff; font-size: 13px; font-weight: 700; }
+        .btn-toggle-cart { background: #f1f5f9; color: var(--primary); border: 1px solid var(--border); border-radius: 8px; padding: 6px 12px; font-size: 13px; font-weight: 600; cursor: pointer; transition: all 0.2s ease; white-space: nowrap; }
+        .btn-toggle-cart:hover { background: #e2e8f0; border-color: #cbd5e1; }
+        .cart-area.collapsed { padding: 18px 24px; }
+        .cart-area.collapsed .cart-body { display: none; }
+        .cart-area.collapsed .cart-header { border-bottom: none; padding-bottom: 0; margin-bottom: 0; }
         #cart-items { list-style: none; max-height: 400px; overflow-y: auto; margin-bottom: 24px; padding-right: 10px; }
         .cart-item { display: flex; justify-content: space-between; align-items: center; padding: 16px 0; border-bottom: 1px solid var(--border); font-size: 14px; font-weight: 600; color: var(--text-main); }
         .cart-item:last-child { border-bottom: none; }
@@ -351,21 +360,28 @@
             </div>
         </div>
 
-<div class="products-area">
-            <div id="product-list" class="product-list">
-                <div style="text-align:center; padding: 60px 20px; color:var(--text-muted); background: #fff; border: 2px dashed var(--border); border-radius: var(--radius); font-size: 16px; font-weight: 600;">
-                    Sizin için en uygun ürünleri listelemek için lütfen yukarıdaki menüden bir kategori seçin veya aşağıdaki <strong>Kullanım Alanına Göre Hızlı Yağ Seçim Rehberi</strong>'nden seçim yapın.
+        <div class="selector-workspace">
+            <div class="products-area">
+                <div id="product-list" class="product-list">
+                    <div style="text-align:center; padding: 60px 20px; color:var(--text-muted); background: #fff; border: 2px dashed var(--border); border-radius: var(--radius); font-size: 16px; font-weight: 600;">
+                        Sizin için en uygun ürünleri listelemek için lütfen yukarıdaki menüden bir kategori seçin veya aşağıdaki <strong>Kullanım Alanına Göre Hızlı Yağ Seçim Rehberi</strong>'nden seçim yapın.
+                    </div>
                 </div>
             </div>
-        </div>
 
-        <div class="cart-area">
-            <div class="cart-title">🛒 Teklif Sepeti</div>
-            <ul id="cart-items">
-                <li style="text-align:center; color:var(--text-muted); padding: 40px 0; font-weight: 600;">Sepetiniz şu an boş.</li>
-            </ul>
-            <button id="btn-whatsapp" class="btn-submit" disabled onclick="sendOrder()">📱 WhatsApp'tan Hızlı Teklif İste</button>
-            <p style="font-size: 12px; color: var(--text-muted); text-align: center; margin-top: 16px; line-height: 1.5;">* Ürünleri sepete ekledikten sonra WhatsApp üzerinden anında güncel fiyat teklifi alabilirsiniz.</p>
+            <div class="cart-area" id="cart-panel">
+                <div class="cart-header">
+                    <div class="cart-title">🛒 Teklif Sepeti <span id="cart-badge" class="cart-badge">0</span></div>
+                    <button type="button" id="btn-toggle-cart" class="btn-toggle-cart" onclick="toggleCartPanel()" aria-expanded="true">Gizle ▲</button>
+                </div>
+                <div class="cart-body">
+                    <ul id="cart-items">
+                        <li style="text-align:center; color:var(--text-muted); padding: 40px 0; font-weight: 600;">Sepetiniz şu an boş.</li>
+                    </ul>
+                    <button id="btn-whatsapp" class="btn-submit" disabled onclick="sendOrder()">📱 WhatsApp'tan Hızlı Teklif İste</button>
+                    <p style="font-size: 12px; color: var(--text-muted); text-align: center; margin-top: 16px; line-height: 1.5;">* Ürünleri sepete ekledikten sonra WhatsApp üzerinden anında güncel fiyat teklifi alabilirsiniz.</p>
+                </div>
+            </div>
         </div>
 
         <!-- ADIM 1 & ADIM 2: SEO & GEO Mıknatısı - Kullanım Alanına Göre Hızlı Yağ Seçim Rehberi ve Ankara Yerel Tedarik Ağı -->
@@ -1241,8 +1257,25 @@
         });
     }
 
+    function toggleCartPanel(forceOpen) {
+        const cartPanel = document.getElementById("cart-panel");
+        const toggleBtn = document.getElementById("btn-toggle-cart");
+        if (!cartPanel || !toggleBtn) return;
+
+        if (forceOpen === true) {
+            cartPanel.classList.remove("collapsed");
+        } else {
+            cartPanel.classList.toggle("collapsed");
+        }
+
+        const isCollapsed = cartPanel.classList.contains("collapsed");
+        toggleBtn.textContent = isCollapsed ? "Göster ▼" : "Gizle ▲";
+        toggleBtn.setAttribute("aria-expanded", String(!isCollapsed));
+    }
+
     function addToCart(productName, btnElement) {
         if(cart[productName]) cart[productName]++; else cart[productName] = 1;
+        toggleCartPanel(true);
         updateCart();
         
         const originalText = btnElement.innerHTML;
@@ -1259,8 +1292,11 @@
     function updateCart() {
         const cartUl = document.getElementById("cart-items");
         const btnWa = document.getElementById("btn-whatsapp");
+        const cartBadge = document.getElementById("cart-badge");
         cartUl.innerHTML = "";
         const keys = Object.keys(cart);
+        const totalQty = keys.reduce((sum, k) => sum + cart[k], 0);
+        if (cartBadge) cartBadge.textContent = String(totalQty);
         if(keys.length === 0) {
             cartUl.innerHTML = '<li style="text-align:center; color:var(--text-muted); padding: 40px 0; font-weight: 600;">Sepetiniz şu an boş.</li>';
             btnWa.disabled = true; return;
