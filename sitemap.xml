@@ -417,4 +417,36 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
+
+  <!-- Yeni Nesil Sektör Trendleri ve Teknik Rehberler -->
+  <url>
+    <loc>https://ankaramdeniyaglar.com.tr/blog-rehber-yeni-nesil-motorlarda-0w20-0w16-ince-viskozite-ve-api-sp-ilsac-gf6-lspi-korumasi</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://ankaramdeniyaglar.com.tr/blog-rehber-hibrit-ve-elektrikli-araclarda-ev-yeni-nesil-sivi-teknolojileri-e-atf-ve-termal-sogutma</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://ankaramdeniyaglar.com.tr/blog-rehber-sahte-madeni-yag-nasil-anlasilir-utts-karekod-kapak-folyosu-ve-fatura-kontrolu</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://ankaramdeniyaglar.com.tr/blog-rehber-yeni-nesil-7-8-9-ileri-otomatik-dct-dsg-ve-cvt-sanzimanlarda-ultra-dusuk-viskoziteli-atf-degisimi</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://ankaramdeniyaglar.com.tr/blog-rehber-euro-6d-scr-sistemlerinde-yeni-nesil-adblue-kalite-standartlari-ve-nox-sensor-korumasi</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
 </urlset>
