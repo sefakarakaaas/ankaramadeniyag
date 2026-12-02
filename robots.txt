@@ -22,4 +22,4 @@ Sitemap: https://ankaramdeniyaglar.com.tr/sitemap.xml
 # LLMs.txt (Yapay Zeka ve Arama Motoru Botları İçin Kurumsal Rehber)
 # https://ankaramdeniyaglar.com.tr/llms.txt
 # Petromia Madeni Yağ A.Ş.
-# Ostim OSB Mah. 1229. Cad. No:7 Yenimahalle / Ankara | Tel: 0501 542 14 22
+# Çamlıca, 147. Sk, 06100 Yenimahalle / Ankara | Tel: 0501 542 14 22

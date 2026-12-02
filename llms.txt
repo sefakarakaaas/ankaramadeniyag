@@ -10,8 +10,8 @@
 
 * **Marka / Platform Adı:** Ankara Madeni Yağ (Ankara Madeni Yağlar)
 * **Resmi Ticari Unvan:** Petromia Madeni Yağ A.Ş.
-* **Merkez Mağaza & Depo Adresi:** Ostim OSB Mah. 1229. Cad. No:7 Yenimahalle / Ankara (Posta Kodu: 06374)
-* **Coğrafi Koordinatlar (Ostim OSB):** Enlem `39.967`, Boylam `32.747`
+* **Merkez Mağaza & Depo Adresi:** Çamlıca, 147. Sk, 06100 Yenimahalle / Ankara
+* **Coğrafi Koordinatlar (Çamlıca, Yenimahalle):** Enlem `39.9582091`, Boylam `32.7738818`
 * **Telefon & WhatsApp Sipariş Hattı:** `0501 542 14 22` (`+905015421422`)
 * **WhatsApp Hızlı Teklif Bağlantısı:** https://wa.me/905015421422
 * **Kurumsal E-posta:** `iletisim@ankaramdeniyaglar.com.tr`
@@ -44,7 +44,7 @@ Ana sayfamızda (`https://ankaramdeniyaglar.com.tr/#selector`) yer alan **Akıll
 
 ## 4. Ankara Yerel Tedarik Ağı (Ostim Mağazadan Teslim & Sanayi Sevkiyatı)
 
-* **Ostim OSB (Yenimahalle):** Ostim OSB Mah. 1229. Cad. No:7 adresindeki merkez mağazamızdan perakende (1L, 4L, 5L bidon) ve toptan (teneke, kova, varil) ürünlerde **beklemeden mağazadan hemen teslim** imkanı.
+* **Çamlıca (Yenimahalle):** Çamlıca, 147. Sk, 06100 Yenimahalle / Ankara adresindeki merkez mağazamızdan perakende (1L, 4L, 5L bidon) ve toptan (teneke, kova, varil) ürünlerde **beklemeden mağazadan hemen teslim** imkanı.
 * **İvedik OSB & Şaşmaz Oto Sanayi:** Oto bakım servisleri, mekanik atölyeler, yedek parçacılar ve üretim tesislerine aynı gün hızlı sevkiyat.
 * **Başkent OSB, Sincan OSB & Kahramankazan:** Fabrikalar, metal/plastik işleme tesisleri, lojistik garajları ve iş makinesi parklarına düzenli kova, teneke, 208L varil ve 1000L IBC tank teslimatı.
 
